@@ -1,0 +1,44 @@
+{
+  "info": {
+    "name": "Product API B5 Jacoco Test",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "1. GET All Products (JSON)",
+      "request": {
+        "method": "GET",
+        "header": [{"key": "Accept", "value": "application/json"}],
+        "url": {"raw": "http://localhost:8080/api/products", "host": ["localhost"], "port": "8080", "path": ["api", "products"]}
+      }
+    },
+    {
+      "name": "2. GET All Products (XML)",
+      "request": {
+        "method": "GET",
+        "header": [{"key": "Accept", "value": "application/xml"}],
+        "url": {"raw": "http://localhost:8080/api/products", "host": ["localhost"], "port": "8080", "path": ["api", "products"]}
+      }
+    },
+    {
+      "name": "3. POST Add Product",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"name\": \"Ban Phim Co\",\n    \"price\": 1200000,\n    \"quantity\": 20\n}"
+        },
+        "url": {"raw": "http://localhost:8080/api/products", "host": ["localhost"], "port": "8080", "path": ["api", "products"]}
+      }
+    },
+    {
+      "name": "4. DELETE Product",
+      "request": {
+        "method": "DELETE",
+        "url": {"raw": "http://localhost:8080/api/products/1", "host": ["localhost"], "port": "8080", "path": ["api", "products", "1"]}
+      }
+    }
+  ]
+}
+
